@@ -1,0 +1,33 @@
+﻿* Orchestra
+   * When section leader decides a change in bowings but you missed one rehearsal 
+* Quartet
+   * You don’t have to ask the guy next to you for his part at 2am when you are practicing and are unsure of his bowings
+* Virtual Lessons
+   * A teacher can’t write/help write/look at annotations on a student’s score
+
+
+Features
+* You never have to ask someone to “search on IMSLP yourself” or AirDrop you the score
+   * Easy switching scores when switching parts
+   * In orchestra, saving tons of time/effort copying bowings
+   * Real time score editing without having to airdrop again and again
+* All you scores organized in one app instead of scattering on your Finder/Files
+* Login function 
+* Score database
+* (Page Turning Function)
+* (Recording Function)
+
+
+Hierarchy:
+
+
+Groups
+        Pieces (Import from catalog or files)
+                Parts
+                        Group annotations
+                        Individual annotations
+
+
+Visibility Settings
+* Share to everyone in the group
+* Share to a specific person
